@@ -28,7 +28,7 @@ I work on modeling and simulation of dynamical systems, mostly in Julia.
 
 ## Contact
 
-[DEINE@EMAIL.de](mailto:DEINE@EMAIL.de)
+[adrianbrune99@gmail.com]()
 
 <!--
 **adrianbrune/adrianbrune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
