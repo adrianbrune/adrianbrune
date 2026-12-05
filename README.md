@@ -1,7 +1,7 @@
 # Hi, I'm Adrian
 
 M.Sc. student in Computer Science in Engineering at the University of Augsburg.
-I work on modeling and simulation of dynamical systems, mostly in Julia.
+I work on modeling and simulation of dynamical systems, mostly in Python or Julia.
 
 ## Current work
 
